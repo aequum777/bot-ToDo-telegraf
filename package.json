@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "check": "node bot.js",
+    "start": "npm install && node bot.js"
+  },
+  "dependencies": {
+    "node": "^24.9.0",
+    "nodemon": "^3.1.10",
+    "telegraf": "^4.16.3"
+  },
+  "type": "module"
+}
